@@ -1,0 +1,88 @@
+
+/* src/styles/main.scss */
+@import './vairables.scss';
+@import 'react-big-calendar/lib/css/react-big-calendar.css';
+
+
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: $primary-font-family;
+  background-color: $color-bg;
+  color: $color-black;
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  overflow: hidden;
+}
+
+.btn {
+  background-color: $color-black; // indigo
+  color: $color-bg;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: $color-black;
+  }
+}
+
+ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: $color-bg;
+  border: 1px solid $color-border;
+  border-radius: $radius-day-tile;
+  margin-top: 0.25rem;
+  max-height: 200px;
+  overflow-y: auto;
+  list-style: none;
+  padding: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  li {
+    padding: $spacing-padding;
+    cursor: pointer;
+    font-family: $primary-font-family;
+    font-size: $font-size-booking;
+    transition: background 0.2s;
+
+    &:hover {
+      background-color: $color-booking-hover;
+    }
+  }
+}

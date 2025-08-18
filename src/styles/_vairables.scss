@@ -1,0 +1,30 @@
+// colors
+$color-bg: #f9fafb;           
+$color-border: #e5e7eb;       
+$color-black: #111827;       
+$color-booking: #bfdbfe;      
+$color-booking-hover: #93c5fd;
+$color-no-booking: #9ca3af;   
+$color-light-gray: #e5e7eb;
+$color-light-black: #222222;
+$overlay-bg: rgba(0, 0, 0, 0.5);
+$spinner-size: 60px;
+$spinner-border: 6px;
+$spinner-bg: #e5e7eb;
+
+// font family
+$primary-font-family:  Helvetica;
+$spacing-padding: 0.5rem;
+$spacing-gap: 1rem;
+$spacing-min-height: 120px;
+$font-weight-bold: 600;
+$primary-box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+$radius-day-tile: 0.5rem;
+$radius-booking: 0.375rem;
+
+$font-size-header: 1.25rem; 
+$font-size-booking: 0.875rem; 
+
+// Breakpoints
+$mobile-breakpoint: 768px;
