@@ -1,0 +1,32 @@
+@import '../../styles/vairables';
+
+.autocomplete {
+  position: relative;
+  max-width: 500px;
+  margin: 1rem auto;
+
+  &__input {
+    width: 100%;
+    padding: $spacing-padding;
+    border: 1px solid $color-border;
+    border-radius: $radius-day-tile;
+    font-family: $primary-font-family;
+    font-size: $font-size-booking;
+    outline: none;
+    transition: all 0.2s;
+
+    &:focus {
+      border-color: $color-booking;
+      box-shadow: 0 0 0 2px $color-light-gray;
+    }
+  }
+
+  &__loading {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: $spacing-padding;
+    font-size: $font-size-booking;
+    color: $color-no-booking;
+  }
+}
