@@ -1,0 +1,73 @@
+@import '../../styles/vairables';
+
+.calendar {
+  &__heading {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: $color-black;
+  }
+
+  &__inner {
+    overflow-x: scroll;
+  }
+
+  &__navigation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    span {
+      margin: 0.5rem 0;
+    }
+
+    @media (min-width: $mobile-breakpoint) {
+      & {
+        flex-wrap: wrap;
+        flex-direction: row;
+        span {
+          font-weight: 600;
+          font-size: 1.2rem;
+        }
+
+      }
+    }
+  }
+}
+
+.rbc-calendar {
+  border: 1px solid $color-light-gray; // light gray
+  border-radius: 8px;
+  font-family: $primary-font-family;
+  min-width: 700px; 
+  font-size: 0.85rem; 
+}
+
+
+.rbc-header {
+  background-color: $color-light-gray; // light gray
+  font-weight: $font-weight-bold;
+  color: $color-black; // dark gray
+  border-bottom: 1px solid $color-light-gray;
+}
+
+.rbc-event {
+  background-color: $color-black; // indigo
+  color: $color-bg;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: $color-light-black;
+  }
+}
+
+.rbc-today {
+  background-color: $color-light-gray;
+}
