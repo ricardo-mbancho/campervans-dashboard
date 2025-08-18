@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.54df8155.css",
-    "main.js": "/static/js/main.c4bcc468.js",
-    "static/js/453.188afe69.chunk.js": "/static/js/453.188afe69.chunk.js",
-    "index.html": "/index.html",
-    "static/media/en-US.cjs": "/static/media/en-US.c3a6319ea4f219498e6f.cjs",
-    "main.54df8155.css.map": "/static/css/main.54df8155.css.map",
-    "main.c4bcc468.js.map": "/static/js/main.c4bcc468.js.map",
-    "453.188afe69.chunk.js.map": "/static/js/453.188afe69.chunk.js.map"
+    "main.css": "/campervans-dashboard/static/css/main.54df8155.css",
+    "main.js": "/campervans-dashboard/static/js/main.0241af19.js",
+    "static/js/453.188afe69.chunk.js": "/campervans-dashboard/static/js/453.188afe69.chunk.js",
+    "index.html": "/campervans-dashboard/index.html",
+    "static/media/en-US.cjs": "/campervans-dashboard/static/media/en-US.c3a6319ea4f219498e6f.cjs",
+    "main.54df8155.css.map": "/campervans-dashboard/static/css/main.54df8155.css.map",
+    "main.0241af19.js.map": "/campervans-dashboard/static/js/main.0241af19.js.map",
+    "453.188afe69.chunk.js.map": "/campervans-dashboard/static/js/453.188afe69.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.54df8155.css",
-    "static/js/main.c4bcc468.js"
+    "static/js/main.0241af19.js"
   ]
 }
